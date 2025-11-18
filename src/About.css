@@ -1,0 +1,28 @@
+.about-container {
+  min-height: 100vh;
+   background: linear-gradient(135deg, #fad0dd, #88e1dd);
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.about-container h1 {
+  font-size: 36px;
+  color: #8e44ad;
+  margin-bottom: 20px;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.about-container p {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 22px;
+  line-height: 1.6;
+  color: #ff4b8b;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 15px 20px;
+  border-radius: 10px;
+  backdrop-filter: blur(3px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}

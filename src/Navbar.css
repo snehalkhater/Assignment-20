@@ -1,0 +1,31 @@
+.navbar {
+  background: linear-gradient(90deg, #fa71a1, #8e44ad);
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #fff;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+}
+
+.links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+.links a:hover {
+  background: #fa71a1;
+  color: #000000;
+}
